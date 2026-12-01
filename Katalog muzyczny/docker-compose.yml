@@ -1,0 +1,10 @@
+﻿services:
+  db:
+    image: postgres:16
+    container_name: katalog_muzyczny_db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: tajnehaslo
+      POSTGRES_DB: muzyka
+    ports:
+      - "5432:5432"
